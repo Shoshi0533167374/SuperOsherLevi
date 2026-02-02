@@ -1,0 +1,15 @@
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\bin\Debug\net7.0\SuperMarket.exe
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\bin\Debug\net7.0\SuperMarket.deps.json
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\bin\Debug\net7.0\SuperMarket.runtimeconfig.json
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\bin\Debug\net7.0\SuperMarket.dll
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\bin\Debug\net7.0\SuperMarket.pdb
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\SuperMarket.csproj.AssemblyReference.cache
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\SuperMarket.GeneratedMSBuildEditorConfig.editorconfig
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\SuperMarket.AssemblyInfoInputs.cache
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\SuperMarket.AssemblyInfo.cs
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\SuperMarket.csproj.CoreCompileInputs.cache
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\SuperMarket.dll
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\refint\SuperMarket.dll
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\SuperMarket.pdb
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\SuperMarket.genruntimeconfig.cache
+C:\שושי\hadasim\תרגול לעבודה\SuperMarket\SuperMarket\obj\Debug\net7.0\ref\SuperMarket.dll
